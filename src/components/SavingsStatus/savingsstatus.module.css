@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 16px 32px;
+}
+
+.container p {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  line-height: 125%;
+  text-align: center;
+  gap: 8px;
+  color: var(--secondary-income);
+  width: 371px;
+  height: 48px;
+}

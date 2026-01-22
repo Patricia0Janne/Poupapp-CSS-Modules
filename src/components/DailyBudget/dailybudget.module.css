@@ -1,0 +1,14 @@
+.dailybudget {
+  color: var(--primary-highlight);
+  font-weight: 700;
+  font-size: 39px;
+  line-height: 125%;
+  margin: 0;
+  text-align: center;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+}

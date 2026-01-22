@@ -1,0 +1,32 @@
+.accont {
+  display: flex;
+  justify-content: space-between;
+
+  color: var(--neutral-text);
+  line-height: 120%;
+  font-size: 15px;
+}
+
+.accont p {
+  margin: 0px;
+}
+
+.bank {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  width: 120px;
+  gap: 6px;
+}
+
+.label {
+  font-weight: 700;
+}
